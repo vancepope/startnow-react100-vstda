@@ -11,23 +11,23 @@
     "test": "npm run build && mocha test/.setup.js test/*.spec.js --exit"
   },
   "dependencies": {
-    "axios": "^0.16.1",
+    "axios": "^0.31.1",
     "bluebird": "^3.5.0",
     "chai": "^3.5.0",
     "expect": "^1.20.2",
-    "express": "^4.15.3",
+    "express": "^4.22.0",
     "fontawesome": "^4.7.2",
     "json-loader": "^0.5.4",
-    "lodash": "^4.15.0",
+    "lodash": "^4.18.1",
     "lodash-webpack-plugin": "^0.10.2",
-    "morgan": "^1.8.1",
+    "morgan": "^1.10.1",
     "nightmare": "^2.10.0",
     "nightmare-react-utils": "^1.0.4",
     "prop-types": "^15.6.2",
     "react": "^15.3.2",
     "react-dom": "^15.3.2",
     "serve-favicon": "^2.0.1",
-    "webpack": "^3.6.0"
+    "webpack": "^5.106.2"
   },
   "devDependencies": {
     "axios-mock-adapter": "^1.6.1",
